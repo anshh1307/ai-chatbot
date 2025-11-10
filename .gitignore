@@ -1,0 +1,10 @@
+# Virtual environments
+.venv/
+env/
+healthbot/
+
+#python cache
+__pycache__/
+
+#keys
+.env

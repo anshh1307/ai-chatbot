@@ -1,0 +1,26 @@
+ai-public-health-chatbot/
+├─ .env
+├─ requirements.txt
+├─ run_dev.bat
+│
+├─ data/
+│  └─ final_disease_kb.xlsx         # <- dataset 
+│
+├─ app/
+│  ├─ main.py                       # FastAPI app entry
+│  ├─ nlu.py                        # Gemini NLU logic
+│  ├─ decision_engine.py            # Symptom → disease matching
+│  ├─ localization.py               # Response text formatting
+│  ├─ database.py                   # logs to PostgreSQL
+│  ├─ models.py                     # Request/Response models
+│  ├─ utils.py                      # Helper functions (language normalization)
+│
+├─ integrations/
+│  ├─ whatsapp/
+│  │   └─ meta_webhook.py           # WhatsApp Cloud API webhook
+│  │
+│  └─ sms/
+│      └─ twilio_webhook.py         # Twilio SMS webhook
+│
+└─ frontend_web/
+   └─ (NextJS files)
